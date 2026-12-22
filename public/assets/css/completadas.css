@@ -1,0 +1,16 @@
+/* Completadas: ocultas en el tablero, salvo que la búsqueda las encuentre */
+.task-card.is-done{display:none}
+.kanban-board.is-searching .task-card.is-done:not(.is-search-out):not(.is-filtered-out){display:block}
+.done-note{display:grid;gap:10px;justify-items:start;background:#fff;border:1px dashed #cfd6e3;border-radius:10px;padding:12px;margin-bottom:11px;font-size:12px;color:#727d90;line-height:1.5}
+.done-note .button{text-decoration:none}
+/* Página de completadas */
+.done-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.done-tools input[type=search]{flex:1;min-width:220px;border:1px solid #dfe4ed;border-radius:9px;padding:11px 13px;font:inherit;font-size:14px}
+.done-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e5e9f1;border-radius:12px;overflow:hidden}
+.done-table th,.done-table td{text-align:left;padding:12px 14px;font-size:13px;border-bottom:1px solid #f0f2f6;vertical-align:top}
+.done-table th{background:#f7f8fb;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#727d90}
+.done-table tr.is-hidden{display:none}
+.done-table a{color:#5267d8;font-weight:700;text-decoration:none}
+.done-table small{color:#939baa}
+.done-empty{padding:30px;text-align:center;color:#939baa;background:#fff;border:1px solid #e5e9f1;border-radius:12px}
+@media(max-width:700px){.done-table .col-hide{display:none}}

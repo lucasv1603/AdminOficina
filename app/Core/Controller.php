@@ -1,0 +1,3 @@
+<?php
+declare(strict_types=1);
+abstract class Controller { protected function view(string $view,array $data=[]):void {extract($data,EXTR_SKIP);$file=__DIR__.'/../Views/'.$view.'.php';if(!is_file($file)){http_response_code(500);exit('Vista no encontrada.');}require __DIR__.'/../Views/layouts/header.php';require $file;require __DIR__.'/../Views/layouts/footer.php';} protected function redirect(string $path):never {header('Location: '.BASE_URL.$path);exit;} protected function requireAuth():void {if(empty($_SESSION['user']))$this->redirect('/iniciar-sesion');} protected function requireAdmin():void {$this->requireAuth();if($_SESSION['user']['role']!=='admin'){http_response_code(403);exit('Acceso denegado.');}}}

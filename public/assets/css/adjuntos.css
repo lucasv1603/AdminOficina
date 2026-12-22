@@ -1,0 +1,14 @@
+/* Archivos adjuntos, eliminar tarea y avisos */
+.task-attach{display:inline-block;margin-right:6px;font-size:11px;font-weight:700;color:#5b6478;background:#f1f3f7;border-radius:10px;padding:2px 7px}
+.attachments-panel{margin-top:22px}.attachments-panel h2{margin-top:0}
+.attach-form{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.attach-form input[type=file]{flex:1;min-width:220px;padding:8px;border:1px dashed #cfd5e2;border-radius:10px;background:#fbfcfe;font:inherit;font-size:13px}
+.attach-note{font-size:12px;margin:8px 0 14px}
+.attach-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.attach-list li{display:flex;align-items:center;gap:14px;padding:11px 14px;border:1px solid #e5e9f1;border-radius:11px;background:#fff;flex-wrap:wrap}
+.attach-ext{flex:none;min-width:46px;text-align:center;font-size:11px;font-weight:800;color:#fff;background:#7b8497;border-radius:8px;padding:7px 6px}
+.attach-info{flex:1;min-width:180px;display:grid;gap:2px}.attach-info strong{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}.attach-info small{color:#8a93a4;font-size:12px}
+.attach-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.attach-actions form{margin:0}.attach-actions .button{text-decoration:none}
+.button.danger-ghost{background:#fff;color:#c4162e;border:1px solid #f0c5cb}.button.danger-ghost:hover{background:#fdeef0}
+.button.danger{background:#c4162e;color:#fff}.button.danger:hover{background:#a81226}
+.danger-zone{margin-top:22px;border:1px solid #f0c5cb;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.danger-zone h2{margin:0 0 4px;color:#a81226}.danger-zone .muted{margin:0;font-size:13px}.danger-zone form{margin:0}
+@media(max-width:600px){.attach-list li{align-items:flex-start}}

@@ -1,0 +1,10 @@
+<?php
+declare(strict_types=1);
+define('APP_NAME','AdminOficina');
+define('APP_TIMEZONE','America/Santiago');
+define('BASE_URL','/AdminOficina/public');
+define('DB_HOST','127.0.0.1');
+define('DB_NAME','taskmanager_office');
+define('DB_USER','root');
+define('DB_PASS','');
+define('SESSION_NAME','taskmanager_office_session');
